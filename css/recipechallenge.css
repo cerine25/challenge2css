@@ -1,0 +1,35 @@
+body {
+  background-color: blanchedalmond;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+header {
+  text-align: center;
+  background-color: rgb(197, 161, 115);
+}
+section {
+  margin: 20px;
+  border: 1px solid black;
+  padding: 4px;
+}
+
+img {
+  max-width: 400px;
+}
+.ingred ul {
+  list-style: circle;
+}
+
+#calo {
+  background-color: #f0b27a;
+}
+#carbs {
+  background-color: #f5cba7;
+}
+#pr {
+  background-color: #fae5d3;
+}
+#fat {
+  background-color: #fdf2e9;
+}
